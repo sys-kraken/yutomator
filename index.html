@@ -6,41 +6,50 @@
 <title>Yutomator - automatic Shorts for your own YouTube channel</title>
 <meta name="description" content="Yutomator is a personal tool that turns videos into Shorts and uploads them to the owner's own YouTube channel.">
 <link rel="stylesheet" href="/style.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<meta name="theme-color" content="#0861de">
 </head>
 <body>
-<header class="top">
-  <a class="brand" href="/">Yu<b>tomator</b></a>
-  <nav><a href="/">Home</a><a href="/privacy">Privacy Policy</a></nav>
-</header>
+<div class="topbar"><header class="top">
+  <a class="brand" href="/" aria-label="Yutomator home"><img class="mark" src="/img/mark.png" alt="" width="38" height="38"><img class="word" src="/img/wordmark.png" alt="yutomator" width="160" height="21"></a>
+  <nav><a href="/" aria-current="page">Home</a><a href="/privacy">Privacy Policy</a></nav>
+</header></div>
 
 <main>
   <section class="hero">
+    <div>
     <h1>Automatic Shorts for <span>your own</span> YouTube channel</h1>
     <p class="lead">Yutomator is a personal, self-hosted tool. It cuts highlight clips from videos you choose,
       writes titles and descriptions with an AI model that runs on your own computer, and uploads the finished Shorts to your own YouTube channel on a schedule.</p>
-    <p><a class="btn" href="/privacy">Read the Privacy Policy</a></p>
+    <p><a class="btn" href="#how">How it works</a><a class="btn ghost" href="/privacy">Privacy Policy</a></p>
+    </div>
+    <img class="hero-logo" src="/img/logo.png" alt="Yutomator logo" width="380" height="247">
   </section>
+
+  <p class="section-title" id="how">How it works</p>
 
   <section class="grid">
     <div class="card">
-      <h2>1. Queue links</h2>
+      <h2><span class="num">1</span>Queue links</h2>
       <p>Paste video links into a private dashboard on your home network. Yutomator remembers every link it has made, so nothing is posted twice.</p>
     </div>
     <div class="card">
-      <h2>2. Clips are made locally</h2>
+      <h2><span class="num">2</span>Clips are made locally</h2>
       <p>Highlights, vertical framing and captions are produced on your own computer. Videos are not sent to any outside service.</p>
     </div>
     <div class="card">
-      <h2>3. Local AI writes the SEO</h2>
+      <h2><span class="num">3</span>Local AI writes the SEO</h2>
       <p>A language model running on the same computer writes the title, description, hashtags and tags for each clip.</p>
     </div>
     <div class="card">
-      <h2>4. Upload to YouTube</h2>
+      <h2><span class="num">4</span>Upload to YouTube</h2>
       <p>With your permission, Yutomator uses the YouTube Data API to upload the Shorts to your channel, private by default.</p>
     </div>
   </section>
 
-  <section class="card wide">
+  <section class="card wide accent">
     <h2>How Yutomator uses your Google account</h2>
     <p>Yutomator asks for one permission: <code>https://www.googleapis.com/auth/youtube.upload</code>, which lets it upload videos to the YouTube channel you sign in with.
       It does not read your email, contacts, files, watch history or any other account data, and it does not delete or edit your existing videos.</p>
